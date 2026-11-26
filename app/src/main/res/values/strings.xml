@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">LinkStream</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_portals">Portals</string>
+    <string name="nav_library">My List</string>
+
+    <string name="hero_badge">SMART WEB MEDIA PORTAL</string>
+    <string name="hero_title">Paste any movie or series website</string>
+    <string name="hero_subtitle">Auto-imports thumbnails, genres, languages, and video streams into your Netflix-style hub.</string>
+    <string name="url_input_hint">Paste website URL or .m3u8 / .mp4 link</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_open_and_scan">Import &amp; Watch</string>
+    <string name="action_scan_now">Auto-Import</string>
+    <string name="action_open_portal">Browse Portal</string>
+    <string name="action_play_native">Play in ExoPlayer</string>
+    <string name="action_play_now">Play</string>
+    <string name="action_more_info">More Info</string>
+    <string name="action_back">Back</string>
+
+    <string name="section_quick_sites">Quick Portals</string>
+    <string name="section_saved_portals">Your Website Portals</string>
+    <string name="section_discovered_media">Recently Imported</string>
+    <string name="empty_portals_title">No website portals added yet</string>
+    <string name="empty_portals_desc">Paste any movie, anime, or streaming website URL above to scan its catalog or play detected video streams.</string>
+    <string name="empty_catalog_title">Your Netflix-style catalog is ready</string>
+    <string name="empty_catalog_desc">Paste any website link above or tap a Quick Portal below. Movies and series from all your links will automatically organize by genre here.</string>
+
+    <string name="browser_popup_blocked">Blocked popup redirect</string>
+    <string name="player_error_title">Switching to fallback stream</string>
+    <string name="player_fallback_web">Open in Portal Web Player</string>
+
+    <string name="settings_title">Scanner &amp; Player</string>
+    <string name="settings_popup_blocker">Block popup ad redirects</string>
+    <string name="settings_popup_blocker_desc">Stops new-tab ad popups and suspicious redirect schemes inside Portal Browser.</string>
+    <string name="settings_desktop_ua">Desktop Browser Mode</string>
+    <string name="settings_desktop_ua_desc">Requests desktop site layouts, which can reveal extra player embeds.</string>
+    <string name="settings_auto_scan">Auto-import cards while browsing</string>
+    <string name="settings_auto_scan_desc">Automatically extracts movie/series posters, genres, and links into your Home shelves.</string>
+    <string name="how_it_works_title">How Link Extraction Works</string>
+    <string name="how_it_works_body">1. Paste any website link in Home or Portals to automatically import posters, genres, languages, and direct video feeds.\n2. Mixed titles from multiple sites are grouped into unified Genre rows.\n3. Tapping Play auto-sniffs .m3u8/.mp4 streams for Media3 ExoPlayer or plays smoothly inside the fullscreen Portal Web Player.</string>
+</resources>
